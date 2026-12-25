@@ -1,0 +1,15 @@
+{
+    "files": [
+        {
+            "path": "skin.skn",
+            "sha256": "f32bc8d53ff602e9b83f3326568b9f14c3b4c78146be0d6d1493aa21c2d5d0b0",
+            "size": 21644
+        },
+        {
+            "path": "skin.png",
+            "sha256": "5600e584141f1f3b5c7537738847f309796ad6142735fd64afd1dc10cde5d219",
+            "size": 230360
+        }
+    ],
+    "version": 1
+}
